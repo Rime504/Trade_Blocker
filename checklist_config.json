@@ -1,0 +1,37 @@
+{
+    "checklist": [
+        "Higher timeframe trend confirmed (4H and Daily align)",
+        "Key support/resistance level identified and price is at the level",
+        "Volume analysis shows confirmation (increasing on move toward entry)",
+        "Minimum 3 indicators show confluence (specify which: RSI, MACD, EMA, etc.)",
+        "Risk:Reward ratio is 1:2 or better (calculated and verified)",
+        "Stop loss is below/above structure (not arbitrary)",
+        "Take profit aligns with next key level or Fibonacci extension",
+        "Position size calculated: risking max 1-2% of account",
+        "Checked economic calendar: no major news in next 2 hours",
+        "Market volatility (ATR) is within acceptable range for strategy",
+        "Entry timing matches strategy rules (e.g., London open, NY session)",
+        "Timeframe confluence: setup valid on multiple timeframes",
+        "Not revenge trading or emotional after previous trade",
+        "Mental state check: calm, focused, no anxiety or overconfidence",
+        "Following trading plan exactly - this is an A+ setup per my rules"
+    ],
+    "trading_url": "https://www.tradingview.com/chart/",
+    "lock_duration": 240,
+    "_comments": {
+        "lock_duration_explanation": "Duration in MINUTES that trading remains unlocked after checklist completion. Default 240 = 4 hours.",
+        "customization_tips": [
+            "Add/remove items from 'checklist' array as needed",
+            "Keep criteria specific and measurable",
+            "Order items from objective (technical) to subjective (psychological)",
+            "Typical range: 10-20 items (too few = not thorough, too many = overwhelming)",
+            "Change 'trading_url' to your broker platform if not using TradingView",
+            "Adjust 'lock_duration' based on trading session length"
+        ],
+        "example_variations": {
+            "scalper": "lock_duration: 60-120 (1-2 hours)",
+            "day_trader": "lock_duration: 240-360 (4-6 hours)",
+            "swing_trader": "lock_duration: 480+ (8+ hours or remove auto-relock)"
+        }
+    }
+}
